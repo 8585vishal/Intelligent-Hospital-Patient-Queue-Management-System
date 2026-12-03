@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Hospital Patient Queue Management System",
+  "description": "A hospital patient triage and queue management system using Priority Queue and FIFO data structures to prioritize Emergency, Urgent, and Normal patients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
